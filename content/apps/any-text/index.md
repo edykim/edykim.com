@@ -17,4 +17,4 @@ If you have any questions, please contact me via [email (anytext@edykim.com)](ma
 
 - [Privacy Policy](/app/any-text/privacy-policy)
 
-<small>(c) 2020 Yong Gyun Kim</small>
+<small>(c) 2026 Yong Gyun Kim</small>
