@@ -4,7 +4,7 @@ author: haruair
 uuid: "2c0c3c79-5461-4d5d-88ca-042fe64ac0e2"
 type: page
 date: "2024-03-06T09:35:31"
-updatedOn: "2026-10-05T00:31:54"
+updatedOn: "2026-11-29T14:34:52"
 lang: ko
 url: bookmarks 
 noIndex: true
@@ -14,6 +14,7 @@ noIndex: true
 
 ## 웹/인터넷
 
+- [모닥불](https://blogs.jagunbae.com/){data-lang=국문 data-tags=피드}
 - [People and Blogs](https://peopleandblogs.com/){data-lang=영문 data-tags=정보,웹진}
 - [WriterDeck.org](http://www.writerdeck.org/){data-lang=영문 data-tags=키보드,정보}
 - [Dead Simple Sites](https://deadsimplesites.com/){data-lang=영문 data-tags=정보,아카이브}
